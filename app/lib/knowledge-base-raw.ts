@@ -1193,11 +1193,11 @@ Recruiters who read "Wirtschaftsinformatik student" sometimes default to "SAP / 
     }
   },
 
-  // ---------- 10. Why I Build, Not Theorize --------------------------------
+  // ---------- 10. Why I Build ----------------------------------------------
   {
     id: 'reflection-why-i-build',
     type: 'reflection',
-    text: `Why I Build, Not Theorize
+    text: `Why I Build
 
 ## THE CORE BELIEF
 
@@ -1213,7 +1213,7 @@ So when I think about my career, I don't think about "what would I theorize abou
 
 **joanduan.dev**: Instead of writing "I can build AI-native products," I built a portfolio site whose Hero IS the AI-native product. The visitor sees the claim executed before they read it.
 
-**WayBack**: Instead of theorizing about context-aware recommendation (the paper does that), I shipped a frontend that makes the framework feel like a consumer app. The paper still exists; my contribution is the live product.
+**WayBack**: Instead of stopping at the 2017 paper on context-aware recommendation, we built a working app on top of it and then tested it with real users. I did the frontend and interaction design, the user study and the diary study, and co-wrote the course report.
 
 **Interview Me (currently shipping)**: Instead of "I'm learning RAG," I built a RAG-powered Q&A system from scratch in 4 hours of focused work, and it's deploying as a real feature on a real site you can visit. Learning shows up as shipped artifacts.
 
@@ -1265,7 +1265,7 @@ I also don't mean "I'm anti-rigor." WayBack is paper-aligned; the Tableau analys
 
 ## THE SHORT VERSION
 
-A role in data, AI or digitalization, where business and technology meet and where the bar is shipping things real users actually use. I want to learn from people years ahead of me, and I want to contribute non-trivially within weeks of joining. Availability: a 6-month full-time internship in Munich, starting March 2027.
+A role in data, AI or digitalization, where business and technology meet and where the bar is shipping things real users actually use. I want to learn from people years ahead of me, and I want to contribute non-trivially within weeks of joining.
 
 ## THE LONGER VERSION
 
@@ -1305,7 +1305,7 @@ A role in data, AI or digitalization, where business and technology meet and whe
 
 ### Specific role categories that fit
 
-**Internship roles I'd consider (6 months, full-time, Munich, from March 2027)**:
+**Internship roles I'd consider**:
 - Data analyst or analytics engineer working with real business data
 - Applied AI or ML intern building LLM features, RAG systems or agents
 - Digitalization or digital transformation roles that connect business processes and technology
@@ -1332,13 +1332,12 @@ That's the team I'm building toward. If that sounds like your team, let's talk.`
     metadata: {
       topic_tags: ['team-fit', 'job-search', 'AI-startup', 'internship',
                    'role-fit', 'energy-transition', 'digitalization',
-                   'availability', 'reflection', 'career-direction'],
+                   'reflection', 'career-direction'],
       skills_demonstrated: [],
       honesty_notes: ['this is a fit / preference chunk, not a skill claim',
                      'seeking roles in data, AI and digitalization, where business and technology meet',
                      'open to large companies driving digital transformation, consulting (management and technology), and AI-focused startups',
                      'in industrial or automotive companies, interested only in AI, ML, data or IT roles; not seeking pure mechanical engineering or traditional manufacturing operations roles',
-                     'availability: 6-month full-time internships in Munich from March 2027',
                      'do not name specific companies as targets']
     }
   },

@@ -12,7 +12,7 @@ brand
 
 **Lane B — Tech consulting & DAX in-house digital teams.** Recruiters and hiring managers at strategy/digital consulting (Accenture, Capgemini, Deloitte Digital) and DAX in-house digital units (BMW, Allianz, SAP, Siemens, Bosch). Evaluating Joan for Werkstudent, Praktikum, or graduate roles in digital strategy, UIUX, or business-information-systems work. Reads the site looking for: maturity, polish, communication clarity, evidence of structured thinking. Will reject anything that reads as art-school self-indulgent or technically frivolous.
 
-**Critical design constraint:** the same surface must be credible to BOTH reads simultaneously. The base layer (typography, spacing, hairline scaffolding, mono micro-labels, editorial copy) stays restrained and polished — passes the consulting/DAX read. Two prominent technical moments carry the AI signal for the startup read: **(1)** the Hero particle state machine paired with the Compositional Reading modal feedback loop, and **(2)** the Interview Me RAG chat. The per-project custom data visualizations in Projects and Data Lab carry the analytical signal for both audiences simultaneously.
+**Critical design constraint:** the same surface must be credible to BOTH reads simultaneously. The base layer (typography, spacing, hairline scaffolding, mono micro-labels, editorial copy) stays restrained and polished — passes the consulting/DAX read. Two prominent technical moments carry the AI signal for the startup read: **(1)** the Hero particle state machine paired with the Compositional Reading modal feedback loop, and **(2)** the Interview Me RAG chat. The per-project custom data visualizations in Projects carry the analytical signal for both audiences simultaneously.
 
 **Secondary visitor:** peer designers, design leads, and potential collaborators who recognize considered craft. They amplify reach by sharing the link and remembering the name.
 
@@ -22,7 +22,7 @@ brand
 
 ## Product Purpose
 
-Joan's personal portfolio at `joanduan.dev`. The portfolio's purpose is to convert recruiter attention into outreach (email, LinkedIn message, Calendly booking) by demonstrating — not asserting — that the author is a designer-developer-analyst of unusual editorial sensibility, with the work to back it.
+Joan's personal portfolio at `joanduan.dev`. The portfolio's purpose is to convert recruiter attention into outreach (email, LinkedIn message) by demonstrating — not asserting — that the author is a designer-developer-analyst of unusual editorial sensibility, with the work to back it.
 
 **Success:** a recruiter or collaborator closes the tab thinking *"this person is rare"* and reaches out. Memorability and reachout-rate are the dual signals; craft is the mechanism that produces both.
 
@@ -46,9 +46,8 @@ Center typographic stack, in order top to bottom:
   - "Building things that make sense to the people who actually use them."
   - "Trying to think clearly when most things compete for attention."
   - "Quietly obsessed with details most people skip."
-- Three pillar chips, mono in Burnt Sienna, square-bracket flanked: `[BUILDER]  [CREATOR-LITERATE]  [AI-NATIVE]`
 
-Top-right lockup: `JOANDUAN.DEV · V0.3` in mono, **Burnt Sienna** (not mute gray). This is the v0.3 refinement applied to bookend the composition vertically against the pillar chips at the bottom — resolving the upper-two-thirds warmth deficit identified by the Compositional Reading modal.
+Top-right lockup: `JOANDUAN.DEV · V0.3` in mono, **Burnt Sienna** (not mute gray). This is the v0.3 refinement that resolved the upper-two-thirds warmth deficit identified by the Compositional Reading modal. The three pillar chips that used to sit under the intent copy (`[BUILDER]`, `[CREATOR-LITERATE]`, `[AI-NATIVE]`) were removed in December 2026, so the lockup no longer bookends against them.
 
 Bottom strip, mono micro-labels arranged in three columns:
 
@@ -63,47 +62,48 @@ The right arrow is a button. On click, it opens the Compositional Reading modal 
 Section heading: en-dash flanked `– ABOUT –`.
 Title: `Probare et Aedificare.` Subtitle: `To prove, and to build.`
 
-Seven chapters: `THE MOVE`, `THE VOICE`, `THE CLIMB`, `THE PIVOT`, `THE BRIDGE`, `CURIOSITIES`, `THE BELIEF`.
+A short first-person introduction sits under the subtitle.
+
+Seven chapters, one short paragraph each: `THE MOVE`, `THE VOICE`, `THE CLIMB`, `THE PIVOT`, `THE BRIDGE`, `CURIOSITIES`, `THE BELIEF`.
 
 TUM ID Badge component on the right (sticky on desktop): lanyard mark on top, badge below with photo, `DESIGNER · ENGINEER · ANALYST` role row, `B.SC. INFORMATION SYSTEMS` credential row, `DOUBLE-TAP TO FLIP` instruction. Badge has stacked shadows, parallax tilt on cursor movement, flip animation on double-tap.
 
 The TUM ID Badge **IS** the earned layered exception per Elevation doctrine. It is the only component on the site permitted to use shadows and 3D treatment.
 
-#### 3. Experience
+#### 3. Research
+
+Section heading: en-dash flanked `– RESEARCH –`.
+Title: `Research and writing.`
+
+Same editorial entry format as Experience, without bullets. Per entry: mono date line (period, type of work, status or co-author), serif title, mono subtitle (research group or course, supervisor), body paragraphs, one closing line in mute gray that states the status plainly (`The study is ongoing. Results are not public yet.` / `Course report, not peer-reviewed.`), optional mono link row.
+
+Two entries: the bachelor thesis (in progress), and the WayBack lab course report with links to the report PDF, the project page and the code.
+
+#### 4. Experience
 
 Section heading: en-dash flanked `– EXPERIENCE –`.
 Title: `Where the resume lives.`
 
 Editorial timeline format. Per entry: mono date range left rail, serif role title, mono subtitle (channel / org / context), outcome bullets with Burnt Sienna em-dash leaders, mono skill tag row, optional afterthought-project link with arrow.
 
-First entry: Co-founder of Content Operations, 1.6M-follower creator channel (Bilibili / Douyin).
+Two entries: Intern, Quality Management Digitalization at BMW Group (2026 to present), and Co-founder of Content Operations, 1.6M-follower creator channel (Bilibili / Douyin).
 
-Closing line: `MORE TO COME, CURRENTLY LOOKING FOR INTERNSHIP ROLES`.
-
-#### 4. Projects
+#### 5. Projects
 
 Section heading: en-dash flanked `– PROJECTS –`.
 Title: `What I'm working on.`
-Subtitle: `Eight projects. Three live, one in progress, four on the roadmap.`
+Subtitle: `Three projects. All live.`
 
-Eight entries. Each entry pairs a **custom data visualization preview** with the project description. Per entry layout:
+Three entries. Each entry pairs a **custom data visualization preview** with the project description. Per entry layout:
 
-- Custom viz container with status badge in a corner pill: `LIVE` / `IN PROGRESS` / `BUILDING` / `PLANNED` / `ROADMAP`
-- Category tag in Burnt Sienna: e.g. `ENGINEERING / FRONTEND`, `DATA / ANALYTICS`, `AI / AUTOMATION`, `DATA / FORECASTING`, `AI / RESEARCH`, `AI / NLP`
+- Custom viz container with status badge in a corner pill (currently all `LIVE`)
+- Category tag in Burnt Sienna: `AI / AGENTS`, `AI / RESEARCH`, `RESEARCH / LAB COURSE`
 - Serif project title
 - Body copy
 - Stack chip row (mono, hairline-framed)
 - Date stamp + `VIEW` / `CODE` / `DEMO` links with arrows
 
-Project list: joanduan.dev, WayBack, Creator Economy Analytics, AI Sales Workflow CLI, Industrial Sales Forecasting, AI Vision Evolution, NLP on Creator Comments.
-
-#### 5. Data Lab
-
-Section heading: en-dash flanked `– DATA LAB –`.
-Title: `Smaller experiments.`
-Subtitle: `Focused analytical notebooks and dashboards, narrower in scope than the projects above, but built end-to-end on real data.`
-
-Entries are **compact cards** (smaller than Projects entries). The scope axis (featured vs smaller experiments) is what differentiates Projects from Data Lab — not a build-vs-analysis axis. Currently one entry: P&C Insurance Analytics Dashboard (678K policies, 25K claims, 4 views, hairline-divided stat row, mono stack tags, date, `LIVE` badge, `VIEW` link).
+Project list: Repolens, IVI Defect Triage, WayBack.
 
 #### 6. Interview Me
 
@@ -120,9 +120,9 @@ Suggested-prompt chips (4 default, hairline-framed). Free text input with single
 **Section nav**, mono with em-dash prefix:
 
 - `— ABOUT`
+- `— RESEARCH`
 - `— EXPERIENCE`
 - `— PROJECTS`
-- `— DATA LAB`
 - `— INTERVIEW`
 
 **Audio affordance**, mono in Burnt Sienna, sits above CONTACT block:
@@ -140,7 +140,6 @@ Below, hairline-divided rows:
 - mail icon · `haic.duan@gmail.com` · [copy icon]
 - in icon · LinkedIn
 - gh icon · GitHub
-- cal icon · Book 20 min
 
 ### Hero features (not separate IA sections)
 
@@ -217,7 +216,7 @@ This is the default lane an AI code assistant will pull a Next.js + Tailwind por
 
 5. **Built for the slow read AND the fast scan.** The portfolio works in 15 seconds (recruiter triage) AND in 15 minutes (designer-collaborator deep read). Both audiences receive a coherent surface — the difference is only how deep they go.
 
-6. **Restrained base, earned technical moments.** The portfolio runs on two read-layers in parallel. The base layer (typography, spacing, color, navigation, copy) stays restrained, mature, and polished — credible to a DAX or consulting recruiter scanning for "would this person represent us at a client meeting." Two prominent technical moments — **(1)** the Hero particle state machine + Compositional Reading modal feedback loop, and **(2)** the Interview Me RAG chat — demonstrate engineering and design depth, credible to an AI-startup recruiter scanning for "can this person actually build." Per-project custom data visualizations in Projects and Data Lab carry analytical signal for both audiences simultaneously. Every technical moment must pass the test *"does this read as substantive engineering or as decorative novelty?"* — if the answer is the latter, cut it.
+6. **Restrained base, earned technical moments.** The portfolio runs on two read-layers in parallel. The base layer (typography, spacing, color, navigation, copy) stays restrained, mature, and polished — credible to a DAX or consulting recruiter scanning for "would this person represent us at a client meeting." Two prominent technical moments — **(1)** the Hero particle state machine + Compositional Reading modal feedback loop, and **(2)** the Interview Me RAG chat — demonstrate engineering and design depth, credible to an AI-startup recruiter scanning for "can this person actually build." Per-project custom data visualizations in Projects carry analytical signal for both audiences simultaneously. Every technical moment must pass the test *"does this read as substantive engineering or as decorative novelty?"* — if the answer is the latter, cut it.
 
 ## Accessibility & Inclusion
 
@@ -241,7 +240,7 @@ This is the default lane an AI code assistant will pull a Next.js + Tailwind por
 ### Color contrast
 
 - Burnt Sienna `#A0673E` on Ivory `#FAF8F5`: approximately 4.8:1 contrast — passes WCAG AA for normal text.
-- For small text **below 18pt regular or 14pt bold** (pillar chips, micro-labels, version lockup, em-dash bullet leaders, all the small mono structural typography), darken to **`#8C5836`** to retain AA. Use this variant wherever Burnt Sienna would otherwise fall below WCAG AA at small sizes.
+- For small text **below 18pt regular or 14pt bold** (micro-labels, version lockup, em-dash bullet leaders, all the small mono structural typography), darken to **`#8C5836`** to retain AA. Use this variant wherever Burnt Sienna would otherwise fall below WCAG AA at small sizes.
 
 ### Keyboard navigation
 

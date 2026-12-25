@@ -5,23 +5,23 @@ import { createPortal } from "react-dom";
 import Image from "next/image";
 
 const ANALYSIS = {
-  image: "/demo-case/hero-v0-3.png",
+  image: "/demo-case/hero-2026-12.png",
   title: "joanduan.dev — hero (v0.3)",
   sections: [
     {
       label: "compositional structure",
       bullets: [
         "Focal point is the stippled JOAN wordmark, in deliberate tension with the darker central column framing the tagline.",
-        "Hierarchy descends by scale: oversized serif wordmark, mono greeting, body tagline, bracketed tags as a terminal cadence.",
+        "Hierarchy descends by scale: oversized serif wordmark, mono greeting, body tagline.",
         "Three-zone horizontal grid keyed to the footer labels — the scattered translucent squares on the left function as a literal illustration of the 'perception' zone, not ambient texture.",
       ],
     },
     {
       label: "color hierarchy",
       bullets: [
-        "88% ivory ground · 8% ink (typography, wordmark stipple) · 3% mute gray (nav, micro-labels) · 1% caramel (tags, ABOUT underline).",
-        "Technically balanced for minimalist editorial, but tonally unbalanced for the stated 'warm terminal' brand — caramel clusters in one horizontal band at the bottom.",
-        "The upper two-thirds carries no warm anchor — reads closer to monastic-Swiss than to the warmth the brand claims.",
+        "88% ivory ground · 8% ink (typography, wordmark stipple) · 3% mute gray (nav, micro-labels) · 1% caramel (top-right lockup, ABOUT underline, sidebar labels).",
+        "The first reading found this technically balanced for minimalist editorial, but tonally unbalanced for the stated 'warm terminal' brand: caramel clustered in one band of small tags near the bottom, since removed.",
+        "The upper two-thirds carried no warm anchor and read closer to monastic-Swiss than to the warmth the brand claims.",
       ],
     },
     {
@@ -30,7 +30,7 @@ const ANALYSIS = {
       appliedNote: "v0.3 lockup promoted to caramel",
       bullets: [
         "Promote a single element above the fold into caramel — specifically the JOANDUAN.DEV · V0.3 lockup in the top-right.",
-        "Accent color now bookends the composition vertically instead of concentrating in one band — resolves the warmth deficit without adding a fifth token.",
+        "The lockup now carries the accent above the fold, which resolves the warmth deficit without adding a fifth token.",
       ],
     },
   ],

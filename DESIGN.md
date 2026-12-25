@@ -119,13 +119,13 @@ components:
 
 Decision rule for ambiguous design calls: *"what would a field notebook do?"* Notebooks are flat, quiet, evidence-in-margins, page-as-thinking-record. Mono micro-labels function as marginalia. Hairlines function as ruler-drawn dividers. The page is a record of thinking, not a billboard.
 
-The system is overwhelmingly cream and ink, with a single warm-earth accent — Burnt Sienna — that appears only where the page itself wants to point: active nav state, hover hairlines, the TUM ID band, pillar chips, em-dash bullet leaders, the v0.3 lockup top-right, the Compositional Reading kicker. The accent never covers more than ~10% of any screen surface.
+The system is overwhelmingly cream and ink, with a single warm-earth accent — Burnt Sienna — that appears only where the page itself wants to point: active nav state, hover hairlines, the TUM ID band, em-dash bullet leaders, the v0.3 lockup top-right, the Compositional Reading kicker. The accent never covers more than ~10% of any screen surface.
 
-The site holds two read-layers in parallel. The **base layer** stays restrained, mature, and polished — credible to the consulting / DAX recruiter (per `PRODUCT.md` §Users). Two **earned technical moments** carry the AI-startup craft signal: **(1)** the Hero particle state machine paired with the Compositional Reading modal feedback loop, and **(2)** the Interview Me RAG chat. The per-project custom data visualizations in Projects and Data Lab carry analytical signal for both audiences simultaneously.
+The site holds two read-layers in parallel. The **base layer** stays restrained, mature, and polished — credible to the consulting / DAX recruiter (per `PRODUCT.md` §Users). Two **earned technical moments** carry the AI-startup craft signal: **(1)** the Hero particle state machine paired with the Compositional Reading modal feedback loop, and **(2)** the Interview Me RAG chat. The per-project custom data visualizations in Projects carry analytical signal for both audiences simultaneously.
 
 This system explicitly rejects the **SaaS-cream Linear/Vercel/Notion clone** lane named in `PRODUCT.md`: no gradient orbs, no animated gradient blur, no fake dashboard screenshots, no "Build the future" hero copy, no big rounded primary buttons, no purple-pink gradients, no centered-hero-with-two-buttons-and-feature-grid. The framework disappears; the page does not announce its stack.
 
-**Information Architecture (locked, per `PRODUCT.md` §IA):** six top-level sections in fixed order — Hero / About / Experience / Projects / Data Lab / Interview Me — plus a right-side sticky sidebar (section nav + audio affordance + CONTACT block) that persists across all sections.
+**Information Architecture (locked, per `PRODUCT.md` §IA):** six top-level sections in fixed order — Hero / About / Research / Experience / Projects / Interview Me — plus a right-side sticky sidebar (section nav + audio affordance + CONTACT block) that persists across all sections.
 
 **Key Characteristics:**
 
@@ -143,7 +143,7 @@ A restrained palette: tinted neutrals plus one warm-earth accent with a darkened
 
 ### Primary
 
-- **Burnt Sienna** (`#A0673E`): The single signature accent. Used on hairlines, mono micro-labels at large-enough sizes, pillar chips, hover transitions, the TUM ID Badge band, single-data-point highlights in project viz previews, the `JOANDUAN.DEV · V0.3` lockup top-right of Hero, the Compositional Reading modal kicker and `FEEDBACK LOOP CLOSED` line, em-dash bullet leaders in Experience and the Compositional Reading modal, the email line in Interview Me closing copy. Contrast on Ivory `#FAF8F5`: approximately 4.8:1 — passes WCAG AA for normal text.
+- **Burnt Sienna** (`#A0673E`): The single signature accent. Used on hairlines, mono micro-labels at large-enough sizes, hover transitions, the TUM ID Badge band, single-data-point highlights in project viz previews, the `JOANDUAN.DEV · V0.3` lockup top-right of Hero, the Compositional Reading modal kicker and `FEEDBACK LOOP CLOSED` line, em-dash bullet leaders in Experience and the Compositional Reading modal, the email line in Interview Me closing copy. Contrast on Ivory `#FAF8F5`: approximately 4.8:1 — passes WCAG AA for normal text.
 - **Burnt Sienna Dark** (`#8C5836`): The small-text variant. Used whenever Burnt Sienna would otherwise fall below WCAG AA at sizes below 18pt regular or 14pt bold — e.g. the category tags in Projects, the smallest mono micro-labels, em-dash bullet leaders if they render under 12px. Same hue, deeper lightness step; reads as the same color, passes WCAG AA at small sizes.
 
 ### Neutral
@@ -175,12 +175,12 @@ A restrained palette: tinted neutrals plus one warm-earth accent with a darkened
 ### Hierarchy
 
 - **Display XL** (Fraunces, 400, `clamp(4rem, 14vw, 12rem)`, line-height 0.95, letter-spacing -0.04em): the giant `JOAN` Hero wordmark only. Particle-revealed on mount; the single largest typographic moment on the site.
-- **Display** (Fraunces, 400, `clamp(2.5rem, 6vw, 3.75rem)`, line-height 1.05, letter-spacing -0.01em): section openers (`Probare et Aedificare.`, `Where the resume lives.`, `What I'm working on.`, `Smaller experiments.`, `Curious about something I haven't covered?`).
+- **Display** (Fraunces, 400, `clamp(2.5rem, 6vw, 3.75rem)`, line-height 1.05, letter-spacing -0.01em): section openers (`Probare et Aedificare.`, `Research and writing.`, `Where the resume lives.`, `What I'm working on.`, `Curious about something I haven't covered?`).
 - **Headline** (Fraunces, 400, 24px, line-height 1.15): project titles in Projects entries, badge name on the ID card, the Compositional Reading modal title `joanduan.dev — hero (v0.3)`.
 - **Body** (Inter, 400, 18px, line-height 1.6): hero declarative lines, chapter paragraphs, project body copy, Compositional Reading analysis bullets. Cap line length at 65–75ch — never wider, even on desktop where the content area could go further.
 - **Body-sm** (Inter, 400, 16px, line-height 1.6): mobile body, secondary copy, dense reading passages.
 - **Label** (Geist Mono, 400, 12px, line-height 1, letter-spacing 0.3em, uppercase): chapter headers (`THE MOVE`, `THE VOICE`), section markers (`– ABOUT –`, `– EXPERIENCE –`), sidebar nav labels (`— ABOUT`, `— EXPERIENCE`), CONTACT block divider (`— CONTACT —`), audio affordance (`♪ READY · HOVER ME`). Always uppercase, always wide tracking.
-- **Label-micro** (Geist Mono, 400, 10px, letter-spacing 0.2em, uppercase): Hero status tags (`[BUILDER]`, `[CREATOR-LITERATE]`, `[AI-NATIVE]`, `JOANDUAN.DEV · V0.3`, `NOW · INGEST · LEARN · SHIP`, `SEE HOW THIS PAGE READS ITSELF →`, `· PERCEPTION` / `· COMPREHENSION` / `· COMPOSITION`), badge band text (`TUM · CIT`, `TUM · WIRTSCHAFTSINFORMATIK`), Project category tags, Data Lab stat row labels, status pill text, Compositional Reading modal kicker (`· COMPOSITIONAL READING`) and footer (`· THE PAGE READS ITSELF · FEEDBACK LOOP CLOSED`).
+- **Label-micro** (Geist Mono, 400, 10px, letter-spacing 0.2em, uppercase): Hero micro-labels (`JOANDUAN.DEV · V0.3`, `NOW · INGEST · LEARN · SHIP`, `SEE HOW THIS PAGE READS ITSELF →`, `· PERCEPTION` / `· COMPREHENSION` / `· COMPOSITION`), badge band text (`TUM · CIT`, `TUM · WIRTSCHAFTSINFORMATIK`), Project category tags, status pill text, Compositional Reading modal kicker (`· COMPOSITIONAL READING`) and footer (`· THE PAGE READS ITSELF · FEEDBACK LOOP CLOSED`).
 
 ### Named Rules
 
@@ -192,7 +192,7 @@ A restrained palette: tinted neutrals plus one warm-earth accent with a darkened
 
 ## 4. Elevation
 
-The system is flat by default. Section blocks, paragraphs, nav links, project entries, Data Lab compact cards, Interview Me input, and the Hero background segments all sit on the page without shadows or borders — depth is carried by hairline rules, type weight, and spacing.
+The system is flat by default. Section blocks, paragraphs, nav links, project entries, Research entries, Interview Me input, and the Hero background segments all sit on the page without shadows or borders — depth is carried by hairline rules, type weight, and spacing.
 
 There is one earned layered exception: the **TUM ID Badge** in the About section. The badge is a laminated physical object pinned to a V-shaped lanyard, and the elevation work commits to that physicality. The Compositional Reading modal uses a subtle veil over the underlying page; the modal container itself does not carry a shadow.
 
@@ -207,7 +207,7 @@ Used **only** on the TUM ID Badge:
 
 **The One Shadow Rule.** Shadows exist only on the TUM ID Badge. No other component receives a shadow. If a future component needs the laminated feel, that component must justify earning the exception; the default is no.
 
-**The Hairline Rule.** Where another system would use a box, border, or card, this system uses a 1px hairline rule. Section dividers, nav active-state indicators, project entry separators, Data Lab card frames, Interview Me input borders, badge motto separators, contact-block bookends — all hairlines (`h-px` / `w-px`). Cards in Projects and Data Lab use hairline borders only. The hairline is structural; the box is decorative.
+**The Hairline Rule.** Where another system would use a box, border, or card, this system uses a 1px hairline rule. Section dividers, nav active-state indicators, project entry separators, Interview Me input borders, badge motto separators, contact-block bookends — all hairlines (`h-px` / `w-px`). Cards in Projects use hairline borders only. The hairline is structural; the box is decorative.
 
 ## 5. Components
 
@@ -221,7 +221,7 @@ The system rarely uses buttons. Primary navigation, in-page links, project affor
 - **Padding:** none (the rule and label are the only structure)
 - **Border-radius:** N/A (no rectangles)
 
-The few cases where a defined affordance is acceptable: the **copy-email** button in the sidebar (button element, but visually a label with a copy icon — no background, no padding box), the **Book 20 min** Calendly link (same treatment), the **mobile hamburger** trigger (`☰` glyph in a 40x40 frame), and the **Interview Me send icon-button** — the one allowed filled rectangle affordance on the entire site.
+The few cases where a defined affordance is acceptable: the **copy-email** button in the sidebar (button element, but visually a label with a copy icon — no background, no padding box), the **mobile hamburger** trigger (`☰` glyph in a 40x40 frame), and the **Interview Me send icon-button** — the one allowed filled rectangle affordance on the entire site.
 
 ### SideNav (Right-side sticky sidebar)
 
@@ -230,15 +230,15 @@ The right-edge vertical navigation is the most-seen recurring affordance and the
 - **Position:** `fixed right-6 md:right-10 top-1/2 -translate-y-1/2 z-50`, vertical column, hidden on mobile (replaced by hamburger overlay).
 - **Section labels (locked, mono with em-dash prefix per IA):**
   - `— ABOUT`
+  - `— RESEARCH`
   - `— EXPERIENCE`
   - `— PROJECTS`
-  - `— DATA LAB`
   - `— INTERVIEW`
 - **Structure per section link:** hairline rule (`h-px`, `w-3` rest / `w-6` hover-active) + uppercase mono label (`text-[10px] tracking-[0.3em]`). 24px gap between links.
 - **Active state:** Burnt Sienna hairline + ink label. Inferred from `IntersectionObserver` tracking which section is most visible — the active state moves as the user scrolls.
 - **Hover state:** ink label + extended ink hairline. Transition: 200ms.
 - **Audio affordance**, sits between the section nav and the CONTACT block, mono in Burnt Sienna: `♪ READY · HOVER ME`. Hover activates ambient Web Audio (Tone.js). Mouse-leave does NOT stop audio (let it breathe). Click on the label toggles audio off. Tab title gains a speaker icon when audio is active. Audio defaults to OFF on page load.
-- **CONTACT block:** opened by the em-dash flanked `— CONTACT —` mono label. Below, hairline-divided rows: mail icon + email (with copy button), in icon + LinkedIn, gh icon + GitHub, cal icon + Book 20 min. Each row uses the same hairline-mono treatment.
+- **CONTACT block:** opened by the em-dash flanked `— CONTACT —` mono label. Below, hairline-divided rows: mail icon + email (with copy button), in icon + LinkedIn, gh icon + GitHub. Each row uses the same hairline-mono treatment.
 - **Mobile fallback:** hamburger trigger top-right; menu overlay covers the viewport with `backdrop-blur-md` and the same link treatment scaled up.
 
 ### TUM ID Badge (Signature Component, Elevation Exception)
@@ -293,24 +293,13 @@ Each Projects entry pairs a **custom data visualization preview** with the proje
 - **Container:** hairline-divided block, no shadow, no background tint.
 - **Visualization preview:** custom data viz rendered in ink + Burnt Sienna only. Never a screenshot of a Tableau/Looker/PowerBI dashboard. The viz IS the artifact.
 - **Status pill** (corner of viz): mono micro-label uppercase in a Burnt Sienna pill, rounded full. States: `LIVE` / `IN PROGRESS` / `BUILDING` / `PLANNED` / `ROADMAP`.
-- **Category tag** (above title): mono micro-label uppercase in Burnt Sienna Dark `#8C5836`. Examples: `ENGINEERING / FRONTEND`, `DATA / ANALYTICS`, `AI / AUTOMATION`, `DATA / FORECASTING`, `AI / RESEARCH`, `AI / NLP`.
+- **Category tag** (above title): mono micro-label uppercase in Burnt Sienna Dark `#8C5836`. Current values: `AI / AGENTS`, `AI / RESEARCH`, `RESEARCH / LAB COURSE`.
 - **Title:** Fraunces headline, 24–28px, tracking tight.
 - **Body copy:** Inter body, 18px, line-height 1.6, capped at 65–75ch.
 - **Stack chip row:** mono micro-labels, each in a hairline-framed rectangle (border 1px on `--ink`/20%, no fill). Examples: `Next.js`, `Python`, `Claude API`, `Voyage AI`, `D3`.
 - **Date stamp + links:** mono micro-label date at left, `VIEW →` / `CODE →` / `DEMO →` mono links at right with arrow glyphs. Each link uses the hairline-label affordance treatment.
 
-The seven canonical entries: joanduan.dev · WayBack · Creator Economy Analytics · AI Sales Workflow CLI · Industrial Sales Forecasting · AI Vision Evolution · NLP on Creator Comments.
-
-### Data Lab Compact Card
-
-Smaller than Projects entries — focused analytical notebooks and dashboards, narrower in scope but still built end-to-end on real data. The scope difference (featured vs smaller experiment) is the axis that differentiates Projects from Data Lab, not a build-vs-analysis axis.
-
-- **Container:** hairline-bordered compact card, no shadow.
-- **Status badge:** `LIVE` Burnt Sienna pill, same treatment as Projects status.
-- **Title:** Fraunces headline, slightly smaller than Projects (~22–24px).
-- **Stat row:** horizontal hairline-divided row of figures (e.g. `678K POLICIES · 25K CLAIMS · 4 VIEWS`). Each stat in mono uppercase, Burnt Sienna Dark for small text.
-- **Stack tags:** mono micro-labels in hairline frames, same treatment as Projects stack chips.
-- **Date stamp + `VIEW →` link:** same mono micro-label treatment.
+The three current entries: Repolens · IVI Defect Triage · WayBack.
 
 ### Interview Me Input
 
@@ -332,10 +321,21 @@ Editorial timeline format. No card. Each entry sits on the page with hairline se
 - **Outcome bullets:** Inter body with **leading em-dash in Burnt Sienna** per bullet. No bullet glyph or numeral.
 - **Skill tag row:** mono micro-labels in hairline frames, identical to Projects stack chips.
 - **Optional afterthought-project link:** mono micro-label with arrow glyph.
-- **Section closing line:** mono uppercase, e.g. `MORE TO COME, CURRENTLY LOOKING FOR INTERNSHIP ROLES`.
+
+### Research Entry
+
+Same editorial format as the Experience entry, without bullets. No card.
+
+- **Date line:** mono uppercase micro-label in mute gray: period, type of work, status or co-author.
+- **Title:** Fraunces headline (the full title of the thesis or report).
+- **Sub line:** mono uppercase in mute gray (research group or course, supervisor).
+- **Body:** Inter paragraphs, capped at 65–75ch. No bullet lists.
+- **Closing line:** one smaller Inter line in mute gray that states the status plainly (`The study is ongoing. Results are not public yet.`, `Course report, not peer-reviewed.`).
+- **Link row (optional):** mono micro-label links (`Report (PDF)`, `Project page`, `Code`).
 
 ### About Chapter Block
 
+- A short first-person introduction sits in the section header under the subtitle: Inter, 18–20px, ink at 85% opacity, max-width xl.
 - Mono uppercase chapter title (`THE MOVE`, `THE VOICE`, etc.), Burnt Sienna, `tracking-[0.3em]`, 12px, 32px margin below.
 - Inter body paragraphs, 18px, line-height 1.6, ink at 80% opacity.
 - 24px vertical rhythm between paragraphs, 80–96px between chapters.
@@ -345,7 +345,7 @@ Editorial timeline format. No card. Each entry sits on the page with hairline se
 
 Every major top-level section opens with the same construction:
 
-- **Uppercase mono section marker, en-dash flanked**: `– ABOUT –`, `– EXPERIENCE –`, `– PROJECTS –`, `– DATA LAB –`, `– INTERVIEW ME –`. The visual em-dash characters are presentational only — screen readers must hear the plain section name (see §6 a11y rules).
+- **Uppercase mono section marker, en-dash flanked**: `– ABOUT –`, `– RESEARCH –`, `– EXPERIENCE –`, `– PROJECTS –`, `– INTERVIEW ME –`. The visual em-dash characters are presentational only — screen readers must hear the plain section name (see §6 a11y rules).
 - Below: Fraunces display title (`Probare et Aedificare.`, `Where the resume lives.`, etc.).
 - Below: optional Inter italic subtitle in mute gray, 16–18px, max-width xl.
 
@@ -384,7 +384,7 @@ Never a box. Never a card. The section opens; the content cascades.
 - **Don't** animate CSS layout properties (`top`, `bottom`, `left`, `right`, `width`, `height`). Use `transform` instead.
 - **Don't** add a third font family. Three is the limit (Fraunces + Inter + Geist Mono).
 - **Don't** add filled rectangle buttons anywhere except the Interview Me send icon-button. The hairline-label treatment is the default.
-- **Don't** screenshot a Tableau / PowerBI / Looker dashboard as a Project or Data Lab thumbnail. Render the actual data in ink + Burnt Sienna; the thumbnail IS the artifact.
+- **Don't** screenshot a Tableau / PowerBI / Looker dashboard as a Project thumbnail. Render the actual data in ink + Burnt Sienna; the thumbnail IS the artifact.
 - **Don't** ship a technical moment that reads as decorative novelty. Each one must justify itself as substantive engineering, or be cut.
 - **Don't** use the system-font stack default. The page's first frame must already be on Fraunces / Inter / Geist Mono via `next/font/google`; no FOUT to system fonts.
 - **Don't** use inline em-dashes in prose body copy. Replace with commas, parentheses, or semicolons. The em-dash is reserved for design-element conventions: section heading flanking (en-dash), sidebar nav prefix (em-dash), CONTACT block flanking (em-dash), and Burnt Sienna bullet leaders.
@@ -401,5 +401,5 @@ Never a box. Never a card. The section opens; the content cascades.
 
 ---
 
-Last updated: 2026-05-17
+Last updated: 2026-12-25
 Author: Joan Duan
