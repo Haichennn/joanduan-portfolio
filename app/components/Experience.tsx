@@ -1,20 +1,4 @@
-"use client";
-
 export default function Experience() {
-  function handleRelatedProjectClick(e: React.MouseEvent<HTMLAnchorElement>) {
-    e.preventDefault();
-    const el = document.querySelector(
-      '[data-project-slug="creator-economy-analytics"]'
-    );
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
-    } else {
-      const projectsSection = document.getElementById("projects");
-      if (projectsSection)
-        projectsSection.scrollIntoView({ behavior: "smooth" });
-    }
-  }
-
   return (
     <section id="experience" className="py-24 md:py-32 px-6 md:px-12">
       <div className="max-w-6xl mx-auto">
@@ -165,20 +149,7 @@ export default function Experience() {
                 · Content strategy
               </span>
             </div>
-
-            <a
-              href="#projects"
-              onClick={handleRelatedProjectClick}
-              className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--accent-small)] border-b border-[var(--accent)] pb-0.5 hover:gap-3 transition-all duration-200 cursor-pointer"
-            >
-              An afterthought project this experience sparked
-              <span>→</span>
-            </a>
           </article>
-
-          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--mute)]/40 italic pl-6 md:pl-8">
-            Open to 6-month internships in Munich from March 2027.
-          </p>
         </div>
       </div>
     </section>

@@ -1,7 +1,7 @@
 // =============================================================================
 // Interview Me — Knowledge Base
 // =============================================================================
-// 17 chunks total: 9 PROJECT + 1 EXPERIENCE + 4 SKILL + 3 REFLECTION
+// 15 chunks total: 7 PROJECT + 1 EXPERIENCE + 4 SKILL + 3 REFLECTION
 // All chunks use STAR structure (Situation / Task / Action / Result)
 // Plus "What I learned" and "What I can contribute" closer sections
 //
@@ -43,11 +43,11 @@ TUM coursework project (Group W4) adapting Sappelli et al. 2017 "Context-Aware R
 
 ## TASK
 
-I own the entire frontend, solo. My teammate owns backend (Flask, recommendation algorithm implementations, evaluation pipeline, Railway deployment). My job: turn three paper-described algorithms into an interface a tourist would actually use on their phone — and make the four-criterion evaluation framework visible to users without academic jargon. Mid-project I also redesigned my contribution model to keep ownership legible when working rhythms diverged across the team.
+I own the entire frontend, solo. My teammate owns backend (Flask, recommendation algorithm implementations, evaluation pipeline, Render deployment). My job: turn three paper-described algorithms into an interface a tourist would actually use on their phone — and make the four-criterion evaluation framework visible to users without academic jargon. Mid-project I also redesigned my contribution model to keep ownership legible when working rhythms diverged across the team.
 
 ## ACTION
 
-I shipped a production frontend in React 19 / TypeScript / Tailwind / Vite, deployed on Vercel, integrating with my teammate's REST API.
+I shipped a production frontend in React 19 and Vite (JavaScript, hand-written CSS on a token layer, no CSS framework), deployed on Vercel, integrating with my teammate's REST API.
 
 Four substantial features I shipped:
 
@@ -61,13 +61,23 @@ Four substantial features I shipped:
 
 **Other things I built**: Mobile gesture handlers with horizontal/vertical lock on first 10px (custom pointer logic, mouse excluded from swipe). Flipbook detail panel with chevron + swipe navigation. Draggable bottom sheet (Apple Maps style) with free-drag bounds. Hand-curated 13-zone Munich transit dataset built from real MVV routes (free routing APIs are too unreliable for demos — documented swap-in path for production). Dark/light theme toggle. Live weather + time pill via Open-Meteo. 4-mode route summary.
 
-**Deliberate non-ownership**: I did not implement the recommendation algorithms (CBR/JITIR/CIA), Flask backend, SQLAlchemy models, or Railway deployment. My teammate owns that. I read their algorithm code to inform UX decisions but integrated with their API — I respected their domain.
+**Deliberate non-ownership**: I did not implement the recommendation algorithms (CBR/JITIR/CIA), Flask backend, SQLAlchemy models, the offline evaluation, or the Render deployment. My teammate owns that. I read their algorithm code to inform UX decisions but integrated with their API — I respected their domain.
+
+## EVALUATION (my part: diary study and user study)
+
+The final course report evaluates WayBack on four layers: an offline experiment (my teammate's work), a one-week diary study, a user study, and automated tests. The diary study and the user study were my part.
+
+**Diary study.** For one week in June 2026 both of us used the deployed app around Munich and logged every observation as it happened: 48 entries, tagged as bug, interaction, recommendation quality or idea. Several design changes came directly out of that log. A dismissed proactive banner now stays quiet for 45 minutes or until the user has moved 500 metres. The compare view shows one strength bar per column instead of raw scores that cannot be compared across methods. Closed places are moved down instead of removed. The personal note became reachable from search results and editable after saving. The diary also showed that the day plan depends on the mix of categories and not on the number of saved places, which the balanced seed data had hidden.
+
+**User study.** An online survey with 5 participants plus 6 think-aloud sessions with fixed tasks (save a place, find it again, read the explanation of a recommendation, open the day plan). Participants were recruited through TUM student channels and word of mouth, across computer science, finance, design and biology. Five responses cannot support statistical claims, so the report shows every single response and treats the study as directional evidence. Main findings: 3 of 5 participants named "For this moment" the most useful tab, although "Based on history" had the highest offline precision (1.000 against 0.837). Participants read all three tab labels correctly, but several took "Near you" for a plain distance sort. They trusted the reasons attached to single recommendations, yet two of them first took the app for a general map or a trip planner. Two participants said a large pool of saved places needs folders and planning more than a three-way ranking.
+
+**How to describe it.** WayBack is a course project from the TUM lab course Projects in Recommender Systems (summer semester 2026). It is coursework, not published research. The public repository is github.com/dhalakau/WayBack and includes the report source.
 
 ## RESULT
 
 A frontend that makes a 2017 academic paper feel like a 2026 consumer mobile app, while preserving methodological transparency. The four-criterion evaluation framework is visible in the live UI via the Explanation Breakdown. The proactive notification implements the W4 brief's composite-signal requirement using paper-derived criteria. The Method Comparison view makes the paper's central three-method comparison interactive. Ownership architecture kept individual contributions legible from git history through mid-project coordination drift.
 
-Live by June 11, 2026. ~3,500 lines of React across 3 dedicated component files plus integrated proactive logic in MapPage.jsx. Live demo at wayback-beige.vercel.app.
+Live by June 11, 2026. ~3,500 lines of React across 3 dedicated component files plus integrated proactive logic in MapPage.jsx. Live demo at wayback-one.vercel.app.
 
 ## WHAT I LEARNED
 
@@ -84,12 +94,14 @@ Live by June 11, 2026. ~3,500 lines of React across 3 dedicated component files 
 - I design for cross-functional coordination, not just code correctness. When team rhythms diverge, I redesign architecture to keep ownership legible — a systems move, not an interpersonal one.
 - I integrate well with backend specialists. I read their code well enough to design UX that respects their constraints, but I don't try to own their domain.`,
     metadata: {
-      topic_tags: ['WayBack', 'project', 'frontend', 'React', 'Tailwind',
-                   'Vite', 'TypeScript', 'Leaflet', 'mobile', 'production',
+      topic_tags: ['WayBack', 'project', 'frontend', 'React',
+                   'Vite', 'Leaflet', 'mobile', 'production',
+                   'course-project', 'user-study', 'diary-study', 'think-aloud',
                    'Vercel', 'context-aware', 'tourism', 'recommendation-system',
                    'paper-implementation', 'mobile-gestures', 'paper-faithful',
                    'coordination-architecture', 'independent-components'],
-      skills_demonstrated: ['React-19', 'TypeScript', 'Tailwind-CSS', 'Vite',
+      skills_demonstrated: ['React-19', 'Vite', 'hand-written-CSS',
+                           'diary-study', 'think-aloud-user-study',
                            'Leaflet-maps', 'mobile-gesture-design',
                            'API-integration', 'production-deployment',
                            'Open-Meteo-integration', 'OSRM-routing',
@@ -97,99 +109,11 @@ Live by June 11, 2026. ~3,500 lines of React across 3 dedicated component files 
                            'paper-to-product-translation',
                            'context-aware-ranking', 'composite-signal-evaluation'],
       honesty_notes: ['frontend solo ownership',
-                     'backend was teammate (Flask, SQLAlchemy, Railway)',
-                     'algorithm internals not mine',
+                     'backend was teammate (Flask, SQLAlchemy, Render)',
+                     'algorithm internals and the offline evaluation are not mine',
+                     'course project at TUM, not published research',
+                     'user study is small (5 survey responses, 6 think-aloud sessions): directional evidence only',
                      'no LLM integration in v2 (deliberately removed)']
-    }
-  },
-
-  // ---------- 2. joanduan.dev ---------------------------------------------
-  {
-    id: 'project-joanduan-dev',
-    type: 'project',
-    text: `joanduan.dev — Self-Built Portfolio (May 2026)
-
-## SITUATION
-
-I needed a portfolio for AI / Wirtschaftsinformatik internship applications, but every template-based portfolio site looked the same and signaled nothing specific about me. I'm targeting AI startups and tech-adjacent business roles — the audience expects to see that you can ship, not that you can fill a template. I gave myself one week.
-
-## TASK
-
-Build a portfolio site from scratch — brand identity, copy, code, deployment — in seven days. The site itself had to be the strongest project on it: visiting joanduan.dev should be the demo. Not "here are my projects" but "here is me building a product, right now."
-
-## ACTION
-
-I shipped Next.js 16 + Tailwind v4 + TypeScript on Vercel in 7 days, solo:
-
-**Brand & design system (Day 1-2)**:
-- Mocked the whole site in Figma before writing a line of code — header rhythm, type scale, color palette (warm white #F8F7F4, caramel accent, near-black ink), spacing tokens, mobile/desktop breakpoints
-- Wrote my own copy: "Probare et Aedificare" — to prove, and to build — as personal tagline; About section structured into 7 named blocks (THE MOVE / THE VOICE / THE CLIMB / THE PIVOT / THE BRIDGE / CURIOSITIES / THE BELIEF) instead of a generic bio paragraph
-- Iconography from Lucide React, custom SVG for site structure diagram, ASCII-style section labels
-
-**Hero — the centerpiece (Day 3-4)**:
-- Built a 12,000-particle Canvas animation that reads itself in three segments: PERCEPTION (early CNN, scattered low-level features) → COMPREHENSION (Vision Transformer, attention-clustered patches) → COMPOSITION (multimodal LLM, full scene reasoning). This is the AI Vision Evolution concept made interactive: each segment animates from one model paradigm to the next, so you watch decades of computer vision condense into 8 seconds of motion.
-- Integrated Web Audio API to layer Debussy's Clair de Lune as ambient soundtrack — not auto-playing, but available
-- The Hero IS the project. Every visitor sees decades of computer vision progress in motion, then realizes they're looking at the work of someone applying for AI internships. The medium is the message.
-
-**Site sections (Day 4-5)**:
-- About: 7 blocks turning a CV into a narrative
-- Experience: Co-founder of Content Operations (1.6M follower channel), framed as data-driven editorial operation not "influencer"
-- Projects: 7 cards (WayBack live / joanduan.dev live / Creator Economy Analytics building / 4 planned) — each with status pill, stack tags, AI-domain or data-domain category tag
-- Interview Me section (placeholder during portfolio launch, now being upgraded to RAG-powered chat)
-
-**Mobile responsive (Day 5-6)**:
-- Added hamburger menu nav, breakpoint-aware Hero scaling, touch-friendly tap targets
-- Tested on real iPhone, not just Chrome DevTools mobile mode
-
-**Deploy + iterate (Day 7)**:
-- Vercel deploy, custom domain (joanduan.dev), production debugging
-- Wrote AGENTS.md and CLAUDE.md in repo to document AI-development workflow
-
-**Challenge 1**: Most portfolios are "here are my links." How do I make mine the proof itself?
-**Decision**: The Hero IS the project. Anyone who lands on the site sees me execute the "AI-native builder" claim in the first 10 seconds. Words on the page just confirm what their eyes already showed them.
-
-**Challenge 2**: How honest to be about projects I haven't shipped yet?
-**Decision**: 4 of 8 projects on the Projects page are explicitly marked PLANNED with timeline. I'd rather show a credible roadmap than fake completeness. People who hire builders know what "in progress" looks like.
-
-**Challenge 3**: AI Vision Evolution — how do you visualize an abstract concept (computer vision evolution) without it becoming a slide deck?
-**Decision**: Three particle states, three named labels (PERCEPTION / COMPREHENSION / COMPOSITION), one continuous animation. No text labels except section titles. The concept is felt, not read.
-
-**Challenge 4**: Mobile rendering for a 12K-particle Canvas without killing battery?
-**Decision**: Particle count scales with viewport size; animation pauses when tab not visible (Page Visibility API); requestAnimationFrame throttled below 60fps when needed.
-
-## RESULT
-
-A portfolio site that IS the strongest project on it. Visitors see proof of AI thinking + design system + frontend execution + shipping discipline in the first 30 seconds. The site has handled inbound from a TikTok BD recruiter, a Munich AI startup CEO, and a referral channel through my mother's engineering network — all of whom clicked through and saw the Hero before clicking into projects.
-
-## WHAT I LEARNED
-
-- "I built X" tells; "you're looking at X right now" shows. Portfolios should be live demos of the claim they're making.
-- Figma-first → code is faster than code-first → Figma. The design decisions worth making belong in a low-fidelity tool, not in TypeScript.
-- A self-imposed one-week deadline is more useful than a "polished perfectionist" three-month deadline. Constraint forces clarity.
-- Writing my own copy (instead of using generic portfolio templates) was the highest-leverage decision. Every block has my actual voice.
-
-## WHAT I CAN CONTRIBUTE
-
-- I can build a polished product website from concept to deployment in a week, solo: brand, design system, frontend implementation, deployment, mobile QA.
-- I have working-level Figma + design tokens experience — I designed the visual system, not just executed someone else's.
-- I write product copy that doesn't sound like every other portfolio / SaaS site. The voice is mine, the structure is intentional.
-- I can ship interactive, ambitious frontend (12K-particle Canvas animations, Web Audio integration, multi-state choreographed UX) without external libraries doing the work.
-- I treat the portfolio as the proof, not the brochure. That's the same mindset I bring to client work — demo > description.`,
-    metadata: {
-      topic_tags: ['joanduan.dev', 'portfolio', 'project', 'Next.js-16',
-                   'Tailwind-v4', 'TypeScript', 'Vercel', 'Canvas-animation',
-                   'particle-system', 'Web-Audio-API', 'AI-Vision-Evolution',
-                   'design-system', 'Figma', 'brand-identity'],
-      skills_demonstrated: ['Next.js-App-Router', 'Tailwind-v4', 'TypeScript',
-                           'Canvas-2D', 'particle-systems', 'Web-Audio-API',
-                           'Vercel-deployment', 'Figma-to-code',
-                           'design-token-systems', 'mobile-responsive',
-                           'production-debugging', 'product-copywriting',
-                           'self-directed-1-week-ship'],
-      honesty_notes: ['shipped solo in 7 days',
-                     'Figma at working level not expert',
-                     'planned projects clearly marked as planned',
-                     'site itself is the strongest demo']
     }
   },
 
@@ -381,7 +305,7 @@ This was a focused independent project on a single dataset, not an enterprise BI
 
 ## SITUATION
 
-TUM AI Governance seminar (Profs. Ullstein & Hohendanner, WS25/26), four-person group, individual P4 Synthesis section. The seminar paper needs to quantify how AI capabilities will reshape European labor markets, with three AGI capability scenarios (2x / 5x / 10x current exposure). No off-the-shelf dataset exists for this — Eloundou et al. 2024 (Science) measure US occupation-level exposure, Eurostat publishes EU employment by occupation, but the two use incompatible classification systems (O*NET-SOC vs ISCO-08). Strict seminar rules: GenAI may only polish author-written text, never generate code or analysis. Paper deliverable July 17, 2026.
+TUM AI Governance seminar (Profs. Ullstein & Hohendanner, 2026), four-person group, individual P4 Synthesis section. The seminar paper needs to quantify how AI capabilities will reshape European labor markets, with three AGI capability scenarios (2x / 5x / 10x current exposure). No off-the-shelf dataset exists for this — Eloundou et al. 2024 (Science) measure US occupation-level exposure, Eurostat publishes EU employment by occupation, but the two use incompatible classification systems (O*NET-SOC vs ISCO-08). Strict seminar rules: GenAI may only polish author-written text, never generate code or analysis. Paper deliverable July 17, 2026.
 
 ## TASK
 
@@ -591,11 +515,11 @@ Built and shipped Audit Translator as a Claude Artifact at claude.ai/public/arti
 
 **Production-shaped i18n.** EN/DE bilingual from the start. The DE prompt instruction explicitly preserves standard German professional terminology (ITGC, IAM, recertification, significant deficiency, material weakness) instead of over-translating to local German equivalents — these terms are loanwords in German audit and compliance contexts and over-translating sounds wrong to native professional ears. This was a small detail with disproportionate signaling value when distributing to German employers.
 
-**Distribution.** Shipped as a self-contained Claude Artifact (live URL above), packaged into a 3-page showcase PDF (Audit_Translator_Showcase_RoleAgnostic.pdf), and used as a portfolio attachment in Praktikum applications including Allianz Consulting and Allianz AI Factory. Per-role tagged variants of the PDF tailor the framing to each application.
+**Distribution.** Shipped as a self-contained Claude Artifact (live URL above) and packaged into a 3-page showcase PDF (Audit_Translator_Showcase_RoleAgnostic.pdf).
 
 ## RESULT
 
-Live as a public Claude Artifact (URL above). Used as a portfolio attachment across multiple Praktikum submissions in May 2026 (Allianz AI Factory, Allianz Consulting, others). The artifact and the PDF together let HR reviewers test the design themselves with one click — no install, no signup. The translation quality holds across the three included examples (IT access review, revenue cutoff, segregation of duties) and across EN/DE.
+Live as a public Claude Artifact (URL above). The artifact and the PDF together let HR reviewers test the design themselves with one click — no install, no signup. The translation quality holds across the three included examples (IT access review, revenue cutoff, segregation of duties) and across EN/DE.
 
 ## WHAT I LEARNED
 
@@ -638,7 +562,7 @@ Live as a public Claude Artifact (URL above). Used as a portfolio attachment acr
         'intentional prototype scoping (Claude Artifact instead of full backend) to focus on the design problem',
         'production-shaped i18n (EN/DE) with explicit instructions to preserve standard German professional terminology',
         'treating LLMs as transformation engines rather than free-form text generators',
-        'self-conceived portfolio piece distributed through PDF showcases across multiple Praktikum applications',
+        'self-conceived portfolio piece, also packaged as a PDF showcase',
       ],
       honesty_notes: [
         'Audit Translator is a single-file React prototype hosted as a Claude Artifact at claude.ai/public/artifacts. The Anthropic API call is proxied by the Artifact runtime, not by a backend I built or operate.',
@@ -646,99 +570,6 @@ Live as a public Claude Artifact (URL above). Used as a portfolio attachment acr
         'Defensive parsing in the code is preventive design, not a fix for an observed production failure — usage volume was small and no malformed JSON case was caught in production. The defensive layers (markdown fence stripping, regex JSON extraction, shape validation) are best practices applied proactively, not battle-tested under load.',
         'The translation quality itself is Claude (claude-sonnet-4-5) — I designed the prompt, the schema, the stakeholder personas, and the reasoning UX, but the translation output is the model.',
         "The 'Affected Team' persona is a deliberate naming choice over the more common 'Engineer' or 'Operations' — audit findings affect people across functions, and naming the recipient by role rather than department keeps the prompt reusable across audit types.",
-      ],
-    },
-  },
-
-  // ---------- 8. P&C Insurance Dashboard -----------------------------------
-  {
-    id: 'project-pc-insurance-dashboard',
-    type: 'project',
-    text: `P&C Insurance Analytics Dashboard — freMTPL2 (May 2026)
-
-## SITUATION
-
-I was curious about a specific question: is the P&C insurance industry actually as opaque as it looks from outside, or are the underlying metrics decomposable in a way a Wirtschaftsinformatik student can render in a weekend? Combined Ratio, Loss Ratio, BonusMalus — these are terms you read in DAX annual reports without ever seeing the math. I wanted to find out whether shipping a working dashboard on a public actuarial dataset would teach me the domain faster than reading another whitepaper. The Praktikum application window (Allianz, Munich Re, ERGO) was the catalyst that made me publish what I built, but the curiosity about the domain came first.
-
-## TASK
-
-Build a portfolio-scope analytical dashboard on the freMTPL2 dataset (Charpentier 2014, French Motor TPL) that surfaces the standard P&C profitability KPIs in a way a non-actuarial reviewer can read in 60 seconds, and a domain reviewer can trust. Four views, deployed live, end-to-end in a weekend.
-
-## ACTION
-
-Built and shipped the P&C Insurance Analytics Dashboard, live at insurance-dashboard-site.vercel.app. Stack: Python, pandas, Plotly for interactive visualizations, deployed on Vercel (atypical for a Python data app — chose it for full-code ownership and zero-config deployment over a Streamlit Cloud or Hugging Face Spaces alternative).
-
-**Dataset.** freMTPL2 is the public French Motor TPL benchmark released with Charpentier's 2014 *Computational Actuarial Science with R* — the de facto teaching dataset for European P&C analytics. Using a known benchmark instead of a private dataset means anyone reviewing the dashboard can verify the numbers against the published literature, which is the right tradeoff for a portfolio piece.
-
-**Four views, each decomposing a standard P&C KPI.**
-
-1. **Combined Ratio overview.** Combined Ratio = Loss Ratio + Expense Ratio. The overview decomposes the headline number into its two drivers and shows how each moves across segments. Reviewers see immediately whether profitability is being driven by claim losses or by acquisition/admin costs — the same question that opens any P&C earnings call.
-
-2. **Regional profitability.** France's TPL portfolio aggregated by region, surfacing the Combined Ratio dispersion geographically. A heatmap plus a ranked table together let a reviewer scan "where is this portfolio losing money" in one glance, then drill into specific underperforming regions. Descriptive, not causal — the underlying reason a region underperforms (urban density, vehicle mix, fraud exposure) would require additional features to attribute properly.
-
-3. **DrivAge × VehAge risk heatmap.** Two of the most important rating variables in motor TPL, crossed. The heatmap shows claim frequency intensified in the corners (young drivers in old cars, old drivers in new cars — both elevated risk segments for very different reasons). This is the visualization I use to explain why interactive exploration beats static reports: the structure of risk in two dimensions is invisible in a one-variable bar chart, and it is the kind of pattern that drives actual pricing decisions.
-
-4. **BonusMalus retention dynamics.** BonusMalus is the European no-claims discount system — drivers with no claims accumulate a discount, drivers with claims accumulate a surcharge. The retention view looks at how policyholders move through the BonusMalus distribution over time, which is a proxy for both portfolio quality and customer behavior. Underwriting and customer analytics teams both care about this curve.
-
-**KPI selection — honest framing.** The four KPIs (Combined Ratio with its decomposition, regional Combined Ratio dispersion, DrivAge × VehAge frequency, BonusMalus retention) follow standard P&C insurance analytics conventions. These are not metrics I invented — they are textbook P&C drivers, and my contribution is the implementation: turning the standard KPI set into an interactive, deployable dashboard on a specific real dataset, not the metric selection itself.
-
-**Tool tradeoff.** I am aware that DAX-tier insurance BI teams (Allianz, Munich Re, ERGO) standardize on Tableau, Power BI, or Looker rather than Plotly + Vercel. The choice here was scope: a portfolio piece should be code I fully own and can extend, not a snapshot of a closed BI tool. The interactive view layer (Plotly) preserves the "click and explore" UX a BI dashboard would have, while keeping the implementation in a stack I can show in a code review.
-
-## RESULT
-
-Live at insurance-dashboard-site.vercel.app. Listed as the 3rd project on CV V4 (May 2026). Used as a portfolio attachment in Praktikum applications for Allianz AI Factory, Allianz Underwriting Data, Allianz Consulting, Munich Re Underwriting, Munich Re AI Department, and several others where insurance domain fluency is a fit-check signal. The combination of a live URL plus the screenshot in the application PDF lets the reviewer test the dashboard themselves, instead of trusting a static screenshot.
-
-## WHAT I LEARNED
-
-- Insurance is not a black box. The headline KPIs (Combined Ratio, Loss Ratio, Expense Ratio, BonusMalus retention) are decomposable into a small number of drivers, and once decomposed they are visualizable in a way a non-actuarial reader can follow. The mystique of the industry mostly comes from vocabulary, not from analytical complexity at the dashboard level.
-- Interactive exploration surfaces structure that static reports hide. A two-variable heatmap (DrivAge × VehAge) shows risk concentration that no one-variable bar chart can. When the structure of the data is multi-dimensional, the visualization has to be too.
-- Insurance domain fluency can be loaded into a portfolio without an internship. A weekend on a public benchmark dataset, paired with a live deployable dashboard, demonstrates a credible starting point. The follow-on conversation with the team is what teaches actuarial depth — but you need a starting point to get to that conversation.
-- AI-native engineering plus an insurance domain pick is an unusual positioning. Most Wirtschaftsinformatik students applying to Allianz / Munich Re lead with "Java, SQL, basic ML." Leading with shipped LLM applications plus a shipped insurance dashboard is a different applicant profile — adjacent to actuarial and adjacent to product, in the gap DAX-tier insurance AI teams are explicitly trying to staff.
-
-## WHAT I CAN CONTRIBUTE
-
-- I can read P&C KPIs in their native vocabulary (Combined Ratio decomposition, Loss Ratio drivers, BonusMalus dynamics, regional dispersion) and turn them into interactive surfaces business stakeholders can use. The implementation muscle is here; the domain depth comes from working with the team.
-- I treat domain credibility as a deliverable, not a soft skill. The freMTPL2 dataset choice is deliberate — a public benchmark lets reviewers verify my work against the published literature, instead of trusting an unauditable private analysis.
-- I can build the lightweight analytical layer between raw data (pandas) and end-user views (Plotly), and ship it live (Vercel). For a Werkstudent or Praktikum role where the team needs hands on the data exploration tier rather than the production claims platform, this is the right shape of contribution.
-- I bring an explicit awareness of tool tradeoffs (Plotly vs Tableau, Vercel vs Streamlit Cloud) so I can integrate into a team's existing BI stack rather than insisting on my own choices.
-`,
-    metadata: {
-      topic_tags: [
-        'P&C insurance',
-        'Combined Ratio',
-        'Loss Ratio',
-        'Expense Ratio',
-        'freMTPL2',
-        'Charpentier 2014',
-        'French motor TPL',
-        'BonusMalus',
-        'DrivAge VehAge heatmap',
-        'regional profitability',
-        'Python',
-        'pandas',
-        'Plotly',
-        'Vercel',
-        'actuarial KPIs',
-        'weekend-sprint',
-        'insurance domain',
-      ],
-      skills_demonstrated: [
-        'translating standard P&C insurance KPIs into interactive visualizations',
-        'data exploration on real actuarial dataset (freMTPL2, Charpentier 2014)',
-        'Combined Ratio decomposition (Loss Ratio + Expense Ratio)',
-        'two-dimensional risk segmentation (DrivAge × VehAge heatmap)',
-        'BonusMalus retention dynamics analysis',
-        'regional profitability surfacing through geographical aggregation',
-        'Python data pipeline (pandas) + interactive viz layer (Plotly)',
-        'deploying a Python data application on Vercel (non-default stack choice)',
-        'scoping a portfolio piece to insurance domain to signal targeted job fit',
-      ],
-      honesty_notes: [
-        'The KPI selection (Combined Ratio, Loss Ratio, Expense Ratio, BonusMalus retention) follows standard P&C insurance analytics conventions — these are textbook P&C metrics, not invented by me. My contribution is the implementation: turning the standard KPIs into an interactive dashboard on a specific public dataset.',
-        "freMTPL2 is a public actuarial benchmark dataset released with Charpentier's 2014 textbook (Computational Actuarial Science with R). I did not collect or curate the data; I analyzed an existing, well-known dataset.",
-        'The dashboard is a portfolio-scope analytical surface, not a production claims system. It shows that I can read insurance KPIs, decompose them, and visualize the drivers — it does not show I have shipped an actuarial reserving model or rate-making engine. I would be a learner, not a senior, in those domains.',
-        'Some of the analytical interpretations on the dashboard (e.g. why a specific region underperforms, why a DrivAge × VehAge cell is high-risk) are descriptive observations from the data, not causal claims. Causal attribution would require additional features or a structural model.',
-        'Plotly is appropriate for this scope. I am aware Tableau, Power BI, and Looker are more common in DAX-tier insurance BI teams; choosing Plotly was a tradeoff for Vercel deployability and full code ownership, not because Plotly is the right enterprise choice.',
       ],
     },
   },
@@ -1022,7 +853,7 @@ I'm currently learning production LLM integration end-to-end. I am not claiming 
 
 ## WHERE I'VE PROVEN THIS
 
-Two shipped products: joanduan.dev (portfolio, Next.js 16 + Tailwind v4) and WayBack (tourism re-finding app, React 19 + Vite + Tailwind). Both are real, both have real mobile users testing them, both are deployed on Vercel with custom domains.
+Two shipped products: joanduan.dev (portfolio, Next.js 16 + Tailwind v4) and WayBack (tourism re-finding app, React 19 + Vite + hand-written CSS). Both are real, both have real mobile users testing them, both are deployed on Vercel with custom domains.
 
 ## THE STACK I OWN
 
@@ -1338,7 +1169,9 @@ That ruled out a lot of paths early. It ruled IN AI / data startups, tech-adjace
 
 ## WHAT I'M NOT OPTIMIZING FOR
 
-I'm not optimizing for academic ML research (I'm not pursuing a PhD track and I don't pretend to want to). I'm not optimizing for pure SAP / enterprise consulting (the most common Wirtschaftsinformatik path — and a perfectly fine one, just not mine). I'm not optimizing for prestigious-name brand on the CV regardless of what the actual work is.
+I'm not optimizing for pure SAP / enterprise consulting (the most common Wirtschaftsinformatik path — and a perfectly fine one, just not mine). I'm not optimizing for prestigious-name brand on the CV regardless of what the actual work is.
+
+Research is not on this list. I am writing my bachelor thesis in the Social Computing Research Group at TUM, an interview study with professional game designers about how they work, which tools they use, and where their workflow breaks down. After that I want to do a PhD in human-computer interaction.
 
 ## WHY THIS MATTERS FOR HIRING ME
 
@@ -1356,7 +1189,7 @@ Recruiters who read "Wirtschaftsinformatik student" sometimes default to "SAP / 
       skills_demonstrated: [],
       honesty_notes: ['this is a philosophical / motivation chunk, not a skill claim',
                      'specifically NOT aimed at SAP consulting track',
-                     'not pursuing PhD / research track']
+                     'wants to do a PhD in human-computer interaction after the bachelor thesis']
     }
   },
 
@@ -1469,7 +1302,6 @@ A role in data, AI or digitalization, where business and technology meet and whe
 - **Pure mechanical engineering roles**: not my field and not where my skills are.
 - **Traditional manufacturing operations roles**: in industrial and automotive companies, I'm looking only at AI, ML, data or IT work.
 - **"AI" work that is wrapper-only on existing APIs without real product or process thinking**: I can spot these quickly and they're not where I'll learn.
-- **Pure research labs**: I'm not pursuing a research or PhD track. I respect the work; it's not my mode.
 
 ### Specific role categories that fit
 

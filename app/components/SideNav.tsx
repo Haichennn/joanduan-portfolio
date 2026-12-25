@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Copy, Check, Calendar } from "lucide-react";
+import { Copy, Check } from "lucide-react";
 import { useAudio, type AudioState } from "./AmbientAudio";
 
 /**
@@ -153,10 +153,6 @@ function GithubIcon({ size = 12 }: { size?: number }) {
   );
 }
 
-function CalendarIcon({ size = 12 }: { size?: number }) {
-  return <Calendar size={size} strokeWidth={1.8} aria-hidden="true" />;
-}
-
 const contactLinks: {
   Icon: (props: { size?: number }) => React.JSX.Element;
   label: string;
@@ -173,12 +169,6 @@ const contactLinks: {
     Icon: GithubIcon,
     label: "GitHub",
     href: "https://github.com/Haichennn",
-    external: true,
-  },
-  {
-    Icon: CalendarIcon,
-    label: "Book 20 min",
-    href: "https://calendly.com/haic-duan/intro-chat",
     external: true,
   },
 ];
@@ -247,9 +237,9 @@ function EmailLine({
 
 const sections = [
   { id: "about", label: "ABOUT" },
+  { id: "research", label: "RESEARCH" },
   { id: "experience", label: "EXPERIENCE" },
   { id: "projects", label: "PROJECTS" },
-  { id: "data-lab", label: "DATA LAB" },
   { id: "interview", label: "INTERVIEW" },
 ];
 

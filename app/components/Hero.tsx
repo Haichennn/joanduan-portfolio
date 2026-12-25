@@ -111,19 +111,6 @@ export default function Hero() {
             Quietly obsessed with details most people skip.
           </p>
         </div>
-
-        {/* Tagline footer */}
-        <div className="flex items-center justify-center gap-10 md:gap-12 mt-16">
-          <span className="font-mono text-[11px] tracking-[0.08em] uppercase text-[var(--accent-small)]">
-            [BUILDER]
-          </span>
-          <span className="font-mono text-[11px] tracking-[0.08em] uppercase text-[var(--accent-small)]">
-            [CREATOR-LITERATE]
-          </span>
-          <span className="font-mono text-[11px] tracking-[0.08em] uppercase text-[var(--accent-small)]">
-            [AI-NATIVE]
-          </span>
-        </div>
       </div>
 
       {/* Layer 2 — Floating status labels */}

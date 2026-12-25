@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const title = "Joan Duan — Builder. Creator. AI-Native.";
+const title = "Joan Duan";
 const description =
   "Personal portfolio of Joan Duan — Wirtschaftsinformatik @ TUM, building thoughtful things with AI.";
 

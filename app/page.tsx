@@ -1,8 +1,8 @@
 import Hero from "./components/Hero";
 import About from "./components/About";
+import Research from "./components/Research";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
-import DataLab from "./components/DataLab";
 import InterviewMe from "./components/InterviewMe";
 import SideNav from "./components/SideNav";
 import { AudioProvider } from "./components/AmbientAudio";
@@ -14,9 +14,9 @@ export default function Home() {
         <SideNav />
         <Hero />
         <About />
+        <Research />
         <Experience />
         <Projects />
-        <DataLab />
         <InterviewMe />
       </main>
     </AudioProvider>
